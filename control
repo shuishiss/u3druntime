@@ -1,0 +1,8 @@
+Package: com.ss.u3druntime
+Name: u3druntime
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Description: Universal Unity3D (IL2CPP) in-game runtime inspector & dumper (no Substrate required).
+Maintainer: shuishiss
+Author: shuishiss
+Section: Tweaks
